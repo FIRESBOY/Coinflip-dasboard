@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cfassistant",
+  "version": "${version}",
+  "name": "CoinFlip Assistant",
+  "description": "Auto coinflip tracker with a dark dashboard, live pattern detector and sounds. Made by IamSilentYT.",
+  "authors": ["IamSilentYT"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.iamsilentyt.cfassistant.CFAssistantClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
